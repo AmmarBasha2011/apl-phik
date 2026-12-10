@@ -3,7 +3,7 @@
  "package": "phik",
  "version": "1.0.0",
  "title": "مكتبة phik للغة APL",
- "description": "مكتبة phik للغة APL. كلمات عربية للغة APL تلف حزمة phik.",
+ "description": "قياس ارتباط المتغيّرات بطريقة Phi_K بأسماء عربية: التصنيف والإحصاءات وجودة البيانات.",
  "entry": "phik_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
